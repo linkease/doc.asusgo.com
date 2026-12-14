@@ -31,7 +31,7 @@ ps：海外版机型，6GHz 频段与 320MHz 频宽国内无法使用！
 nvram set DOWNGRADE_CHECK_PASS=1
 ```
 
-* [M 系列 ——>> 梅林改版](/zh/guide/asus/firmware-g.md)
+* [M 系列 ——>> 梅林改版](/zh/guide/asus/firmware-m.md)
 
 #### 三、支持机型
 * 本固件仅支持华硕 GT-BE98 机型，其它机型请勿使用本固件！

@@ -96,6 +96,8 @@ module.exports = ctx => ({
                                         ["changelog/m_102.6_0", "R-102.6"],
                                         ["changelog/m_102.5_0", "R-102.5"],
                                         ["changelog/m_102.4_0", "R-102.4"], 
+                                        ["changelog/r_388.13_2", "R-388.13_2"], 
+                                        ["changelog/r_388.13_0", "R-388.13_0"], 
                                         ["changelog/r_388.12_2", "R-388.12_2"], 
                                         ["changelog/r_388.11_0", "R-388.11"], 
                                         ["changelog/r_388.10_2", "R-388.10_2"], 
@@ -108,8 +110,7 @@ module.exports = ctx => ({
                                 {
                                     title: "固件详情", collapsable: true, children: [
                                         ["firmware-a", "官方改版"],
-                                        ["firmware-m", "梅林改版(R大)"],
-                                        ["firmware-g", "梅林改版(G大)"],
+                                        ["firmware-m", "梅林改版"],
                                     ]
                                 },
                                 {

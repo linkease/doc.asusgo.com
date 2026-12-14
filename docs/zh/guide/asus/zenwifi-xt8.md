@@ -24,7 +24,7 @@
 
 #### 二、固件特色
 * [A 系列 ——>> 华硕官改](/zh/guide/asus/firmware-a.md)
-* [M 系列 ——>> 梅林改版](/zh/guide/asus/firmware-g.md)
+* [M 系列 ——>> 梅林改版](/zh/guide/asus/firmware-m.md)
 
 #### 三、支持机型
 * 本固件仅支持华硕 ZenWiFi-XT8（RT-AX95Q）机型，其它机型请勿使用本固件！
